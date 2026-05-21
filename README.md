@@ -4,14 +4,7 @@
 
 <br/>
 
-<p align="center">
-  <a href="https://github.com/yash-raj-jain22">
-    <img
-      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=22C55E&center=true&vCenter=true&width=700&lines=Building+modern+web+experiences;Full+Stack+Development;JavaScript+•+React+•+Node.js;Always+building+something+new"
-      alt="Typing SVG"
-    />
-  </a>
-</p>
+
 </div>
 
 ---
