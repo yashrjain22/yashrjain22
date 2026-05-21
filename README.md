@@ -58,7 +58,6 @@
 
 ---
 
-
 <div align="center">
 <br/><br/>
 <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=yash-raj-jain22&bg_color=0B1220&color=0A66C2&line=0A66C2&point=E6EDF3&area=false&hide_border=true" alt="activity-graph"/>
@@ -90,31 +89,24 @@
 
 ---
 
-<h2 align="center"><img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="25"/> &nbsp;Let's Connect</h2>
-
-<br/>
+<h2 align="center">Let's Connect</h2>
 
 <p align="center">
-<a href="mailto:yash.r.jain22@gmail.com">
-<img height="40" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-&nbsp;&nbsp;
-<a href="https://linkedin.com/in/yash-raj-jain22">
-<img height="40" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-&nbsp;&nbsp;
-<a href="https://github.com/yash-raj-jain22">
-
+	<a href="mailto:yash.r.jain22@gmail.com">
+		<img height="40" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+	</a>
+	&nbsp;&nbsp;
+	<a href="https://linkedin.com/in/yash-raj-jain22">
+		<img height="40" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+	</a>
+	&nbsp;&nbsp;
+	<a href="https://github.com/yash-raj-jain22">
+		<img height="40" src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+	</a>
 </p>
-<div align="center">
-<img src="https://img.shields.io/badge/GitHub-@yash--raj--jain22-0A66C2?style=for-the-badge&logo=github" alt="GitHub"/>
-</div>
-</a>
-
-<br/>
 
 <p align="center">
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light&border=true" alt="Random Dev Quote"/>
+	<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light&border=true" alt="Random Dev Quote"/>
 </p>
 
 <br/>
